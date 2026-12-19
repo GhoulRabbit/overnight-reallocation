@@ -1,0 +1,35 @@
+Reproduction record, December 19, 2026
+What daily totals miss in overnight reverse repo · v1.0
+Windows x64, CPython 3.12.14, numpy 2.3.5, xlrd 2.0.2, highspy 1.12.0.
+
+A new virtual environment installed the three pinned wheels.
+A second collection of the 24 files matched the original SHA-256 digests.
+Reconciled 66,397 settled rows and 748 operations.
+8 results files reproduced byte for byte.
+The comparison included 288 block-level integer optimality checks in the main
+runs, 36 more under the spelling sensitivity, and the finite tests documented
+in the paper. The upper and lower bounds are conditional on the specified
+disclosure experiments. Reproduction does not test behavioral assumptions.
+
+SHA-256 of all other files in this release
+311cd3ad6ed8311d4eb733dccf91229f9ee5ceeda01711c5b7f3aa3c0b9539a9  CITATION.cff
+cae17ee3161b4eef23b2c9a68303de329c24e4059f8e37b7a03e81c2e2c2c0b2  README.md
+e8a3f1eec36b0387ff67ef888e222b8411991999eb2536f8941aa5e2d49e348a  REPLICATION.md
+8d95a8b79253f6eb062f10a38501f755e3b7ef0c4fb94d615a7bbe5eff40ab37  code/checks.py
+ee6a832274e8947a87674bf306a28615ec2e334eebed7fce09e79d3f1c9ecd53  code/engine.py
+31ed8481d911d25b10cb5098bb6120d678e2af91f7a30546390c1340addeb67b  code/network.py
+66e9e176f1c68f5e0ec8df6e430b090cf8c973df8071df3063af600ef69d6d36  code/run.py
+33bf07c9586a4d81708fd3ebb2da25167a99f3dc63ab5255d9eda75a8f8307b4  code/source.py
+9e6b54d048f43ec31324321b2ed4f4ede71a5478d76ff52ffbed9470e7fe260d  data/sources.json
+9051f6c9440ee25339555cec8de13b4c6f5a460df57d8197edeb32258e63e6e8  index.html
+49d5b23e2d6e7dce84886f8f684fa2dd7503c7a52dfefe0335173629d07dbbf5  paper.pdf
+342fc818973a917524e2a957e447f202b3a742939f32e13d0db960c90b6ae3cf  paper.tex
+b752c74fc94abbe33915e783b6ed240ea903ee00ad21a16db004a0bb7afb9217  requirements.txt
+8f12f62481a21ec80f1cc065151e49c9f59d522424a649a60808c2b1aff94b89  results/calendars.csv
+4079390f9ea9778ae82e52a214c6aa275e867bd9b17867cb2ea10ea2ae9b9791  results/changes.csv
+e3377482c9a9940ad052e5f91bf3fb9e6ccc69e3555882415b6c02c9e3bcb192  results/cyclic.csv
+314a86d4618314194f3157e4e32c09d637a85dc3efeb94c3d5dc983843ca421a  results/designs.csv
+3d737f02f25387b8071b2208ef0033194bdecfed39ef0253874a88a074f30263  results/flows.csv
+037bdb7ab3e0e18899d4f06e9d4ff0698b05065dd3da1effa439745f5f9100ef  results/intervals.csv
+64147f967cfdff0beb5ecdec4aa3851e364744b11941caafd391de5e1ae0ad9f  results/network.csv
+3c57ea963229a304ecbc7730ce46d0594cc54843dfad56d4eb4748ce39c9c4ae  results/summary.json

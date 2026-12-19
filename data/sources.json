@@ -1,0 +1,98 @@
+{
+  "rp_rrp_data_2021_q4.xls": {
+    "url": "https://www.newyorkfed.org/medialibrary/media/markets/DFA/rp_rrp_data_2021_q4.xls",
+    "sha256": "a52216a116a18187a2523f680ec6aaff2f0b58385ac8943206981e6d8685b3d1"
+  },
+  "api_2021_q4.json": {
+    "url": "https://markets.newyorkfed.org/api/rp/results/search.json?startDate=2021-10-01&endDate=2021-12-31&operationTypes=Reverse%20Repo",
+    "sha256": "5dc22e1db6181aa576723b0c6e15862ed255b52fb358cc10462bd9d198b2cd5e"
+  },
+  "rp_rrp_data_2022_q1.xls": {
+    "url": "https://www.newyorkfed.org/medialibrary/media/markets/DFA/rp_rrp_data_2022_q1.xls",
+    "sha256": "a06696a35d3d8e9ba67e35feede5747f984913e1691b7ed012e352273b95c05c"
+  },
+  "api_2022_q1.json": {
+    "url": "https://markets.newyorkfed.org/api/rp/results/search.json?startDate=2022-01-01&endDate=2022-03-31&operationTypes=Reverse%20Repo",
+    "sha256": "2ea2dc080c0e2cce578eda26869809aeb40240ace752b265631c53458cc2c0c6"
+  },
+  "rp_rrp_data_2022_q2.xls": {
+    "url": "https://www.newyorkfed.org/medialibrary/media/markets/DFA/rp_rrp_data_2022_q2.xls",
+    "sha256": "14c56697d1218f7d94e90e79d3ddb6008d04403c4acac84035f929f2a76e2b4a"
+  },
+  "api_2022_q2.json": {
+    "url": "https://markets.newyorkfed.org/api/rp/results/search.json?startDate=2022-04-01&endDate=2022-06-30&operationTypes=Reverse%20Repo",
+    "sha256": "29b9f6c5d7d6086fe70b3c43f8364f0009c79d2cefc22b48dbd463b97699bf94"
+  },
+  "rp_rrp_data_2022_q3.xls": {
+    "url": "https://www.newyorkfed.org/medialibrary/media/markets/DFA/rp_rrp_data_2022_q3.xls",
+    "sha256": "38edb2e7f5c44c4eba93807eae9c625f0044a56c60846b864641236d21e61e2a"
+  },
+  "api_2022_q3.json": {
+    "url": "https://markets.newyorkfed.org/api/rp/results/search.json?startDate=2022-07-01&endDate=2022-09-30&operationTypes=Reverse%20Repo",
+    "sha256": "db2114da21ca4c5871f80e18438e1a2f4c14ab6cac3acc0c534cee20b9159f09"
+  },
+  "rp_rrp_data_2022_q4.xls": {
+    "url": "https://www.newyorkfed.org/medialibrary/media/markets/DFA/rp_rrp_data_2022_q4.xls",
+    "sha256": "29ccdf36cddc70566314390ab4316ccb4b4c411f61405337fa8cad9056dc74f5"
+  },
+  "api_2022_q4.json": {
+    "url": "https://markets.newyorkfed.org/api/rp/results/search.json?startDate=2022-10-01&endDate=2022-12-31&operationTypes=Reverse%20Repo",
+    "sha256": "186e12b111b913101f984901fcfa6d3b82222ee5f7db5ed79585da0c2a2d7615"
+  },
+  "rp_rrp_data_2023_q1.xls": {
+    "url": "https://www.newyorkfed.org/medialibrary/media/markets/DFA/rp_rrp_data_2023_q1.xls",
+    "sha256": "9560c96dff9d18b0eb87453328d88c1319fc3b5e96ba4bae0f73b7d40d5a3abf"
+  },
+  "api_2023_q1.json": {
+    "url": "https://markets.newyorkfed.org/api/rp/results/search.json?startDate=2023-01-01&endDate=2023-03-31&operationTypes=Reverse%20Repo",
+    "sha256": "c0599207263fa3e3affde4f3b0dcdf333e8a63d69fefb60bce48555ce5b9ea49"
+  },
+  "rp_rrp_data_2023_q2.xls": {
+    "url": "https://www.newyorkfed.org/medialibrary/media/markets/DFA/rp_rrp_data_2023_q2.xls",
+    "sha256": "55e79dc57d4c68de093a05d18a45c8d9f654552d9bc1c3145a979d3e31f437ef"
+  },
+  "api_2023_q2.json": {
+    "url": "https://markets.newyorkfed.org/api/rp/results/search.json?startDate=2023-04-01&endDate=2023-06-30&operationTypes=Reverse%20Repo",
+    "sha256": "d363f8127ab9a40149cdc3b381ac262b536b44fd7c31891b476ced3abad3e1a4"
+  },
+  "rp_rrp_data_2023_q3.xls": {
+    "url": "https://www.newyorkfed.org/medialibrary/media/markets/DFA/rp_rrp_data_2023_q3.xls",
+    "sha256": "5183d7a58097f7da3686d495185731ad62c176a6c3fe8aac6229be99065520ab"
+  },
+  "api_2023_q3.json": {
+    "url": "https://markets.newyorkfed.org/api/rp/results/search.json?startDate=2023-07-01&endDate=2023-09-30&operationTypes=Reverse%20Repo",
+    "sha256": "40c85cff3ca2d08132b493820e4aace6b39937da4ce00d1bccbc88003a83382c"
+  },
+  "rp_rrp_data_2023_q4.xls": {
+    "url": "https://www.newyorkfed.org/medialibrary/media/markets/DFA/rp_rrp_data_2023_q4.xls",
+    "sha256": "bd15072a6f69b567673906ab6280bb8fcc344bd26e50b446234fff82e319124f"
+  },
+  "api_2023_q4.json": {
+    "url": "https://markets.newyorkfed.org/api/rp/results/search.json?startDate=2023-10-01&endDate=2023-12-31&operationTypes=Reverse%20Repo",
+    "sha256": "51fc2b58db39692e270b512edf38ee0146d88636c8e0e8d65e19a24e4fb3dbc9"
+  },
+  "rp_rrp_data_2024_q1.xls": {
+    "url": "https://www.newyorkfed.org/medialibrary/media/markets/DFA/rp_rrp_data_2024_q1.xls",
+    "sha256": "dc2d508af43b0970281e5820ae74ba2864267e1c1520b898ed18ebabc173f43d"
+  },
+  "api_2024_q1.json": {
+    "url": "https://markets.newyorkfed.org/api/rp/results/search.json?startDate=2024-01-01&endDate=2024-03-31&operationTypes=Reverse%20Repo",
+    "sha256": "e2632486d7f600c970176c1bb9f2b5a9a9229245e46e949afc1a0e4f4160767b"
+  },
+  "rp_rrp_data_2024_q2.xls": {
+    "url": "https://www.newyorkfed.org/medialibrary/media/markets/DFA/rp_rrp_data_2024_q2.xls",
+    "sha256": "224e796576ddf2400a4c12861386659adb52f89bcbb6384d41e6350610091347"
+  },
+  "api_2024_q2.json": {
+    "url": "https://markets.newyorkfed.org/api/rp/results/search.json?startDate=2024-04-01&endDate=2024-06-30&operationTypes=Reverse%20Repo",
+    "sha256": "a5ab5d908ab3d085c21a3084da220fff5653656d6989e67dc2aa91041bc81c1a"
+  },
+  "rp_rrp_data_2024_q3.xls": {
+    "url": "https://www.newyorkfed.org/medialibrary/media/markets/DFA/rp_rrp_data_2024_q3.xls",
+    "sha256": "ede98ebabdb623fd9548e5c1d66ca1ce2d4d8a3be79fbec859ecd116546c1540"
+  },
+  "api_2024_q3.json": {
+    "url": "https://markets.newyorkfed.org/api/rp/results/search.json?startDate=2024-07-01&endDate=2024-09-30&operationTypes=Reverse%20Repo",
+    "sha256": "b4bcefe86988e6cd9ed2198c1443b8487528d94a9f092e42d5d4fd1af2f416b0"
+  }
+}

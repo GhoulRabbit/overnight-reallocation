@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "Please cite the preprint and the replication version used."
+title: "What daily totals miss in overnight reverse repo"
+type: software
+authors:
+  - family-names: Nie
+    given-names: Zirun
+    affiliation: "Qiuzhen College, Tsinghua University"
+version: "1.0"
+date-released: "2026-12-19"
+repository-code: "https://github.com/GhoulRabbit/overnight-reallocation"
+url: "https://ghoulrabbit.github.io/overnight-reallocation/"
+preferred-citation:
+  type: report
+  title: "What daily totals miss in overnight reverse repo"
+  authors:
+    - family-names: Nie
+      given-names: Zirun
+  institution:
+    name: "Qiuzhen College, Tsinghua University"
+  year: 2026
+  version: "1.0"
+  url: "https://github.com/GhoulRabbit/overnight-reallocation/tree/v1.0"

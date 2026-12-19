@@ -1,0 +1,72 @@
+{
+  "T": 747,
+  "accepted": 2242486,
+  "across": 2625661,
+  "aggregate": 11779335,
+  "anonymous": 11468998,
+  "anonymous_by_group": 14630813,
+  "anonymous_max": 1091660556,
+  "collapsed": {
+    "H": 22955689,
+    "anonymous": 11468998,
+    "daily_lists": 167352,
+    "labels": 175,
+    "monthly": 0
+  },
+  "drop_and_bridge": {
+    "H": 22936153,
+    "anonymous": 11457911,
+    "labels": 178,
+    "monthly": 0
+  },
+  "end": "2024-09-30",
+  "exceptions": 1,
+  "gross": 34737074,
+  "group_lists": 2866066,
+  "group_lists_freeze_other": 3818104,
+  "group_lists_peaks": 2866214,
+  "labels_by_group": [
+    119,
+    18,
+    41
+  ],
+  "list_bounds": {
+    "common": [
+      167354,
+      60940,
+      143078,
+      36387
+    ],
+    "peak": [
+      167354,
+      60940,
+      143078,
+      36535
+    ]
+  },
+  "max_participants": 115,
+  "median": 29209,
+  "min_participants": 44,
+  "monthly_blocks": 36,
+  "offset": 22957739,
+  "omit_adjacent": 22888044,
+  "peak": 160000,
+  "pooled_lists": 167354,
+  "settled": 2238886,
+  "smallest_change": [
+    "2022-05-02",
+    "2022-05-03",
+    41933
+  ],
+  "sources": 24,
+  "start": "2021-10-01",
+  "tests": {
+    "anonymous_pairs": 100,
+    "bridges": 1600,
+    "calendar_pairs": 3048,
+    "network_cases": 647,
+    "profiles": 1680,
+    "switches": 168,
+    "traces": 5392
+  }
+}

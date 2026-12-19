@@ -1,0 +1,3 @@
+scope,k,fixed_base,month_increment,even_increment,cyclic_min_increment,cyclic_sum_increments,cyclic_starts,cyclic_max_increment,hindsight_increment
+aggregate,35,0,0,0,623460,781291688,746,1321614,1883772
+groups,35,2625661,0,2089,597046,692010818,746,1207154,1585641
