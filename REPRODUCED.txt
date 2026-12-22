@@ -1,3 +1,9 @@
+Current typesetting, 15 pages
+paper.pdf SHA-256  515ba70afc3657642c462eab3b26ec505fe5db87c57ea6bf3130d29302021bc7
+paper.tex SHA-256  3a604a7237bb502f0f81679480bc9d8534917c1383dde05fb814d82e78d88461
+
+Original verification record, commit 17869dcfc930f8ecfe8a90990bd43536523148c9
+
 Reproduction record, December 19, 2026
 What daily totals miss in overnight reverse repo · v1.0
 Windows x64, CPython 3.12.14, numpy 2.3.5, xlrd 2.0.2, highspy 1.12.0.

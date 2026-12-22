@@ -31,7 +31,7 @@
 \noindent\textbf{Abstract.}
 Which reveals more about offsetting changes in overnight balances, the names of all participants or the sizes of their positions? In 748 Federal Reserve overnight reverse repo operations, increases of \$22.96 trillion offset decreases elsewhere when summed over successive operations. Daily participation lists, daily totals and full month-end positions together force only 0.73\% of this amount. Daily lists of amounts with the names removed force 49.96\%, even without the month-end positions. Both lower bounds are sharp. For aggregate totals and periodic positions, we characterize every minimal daily profile of offsetting changes. This yields a disclosure design problem in which the value of a calendar in the worst case is governed by the adjacent pairs of dates it covers. The empirical comparison uses delayed releases covering operations from October 2021 through September 2024.
 
-\section{Two days with almost the same total}
+\section{Offsetting changes in overnight reverse repo balances}
 
 Between May 2 and May 3, 2022, participation in the Federal Reserve's overnight reverse repurchase facility fell from \$1,796.302 billion to \$1,796.252 billion. The difference was \$50 million. Someone seeing the names on both days could also have counted 84 participants on Monday and 83 on Tuesday. How much could that observer infer about the size of the offsetting changes in positions?
 
@@ -45,7 +45,7 @@ The key difficulty with periodic reporting is the intervening path of totals. A 
 
 Our statistic is half of the amount version of excess job reallocation in Davis and Haltiwanger \cite{dh}. Their distinction between net and gross changes carries over to successive overnight balances. Kacperczyk, Sialm and Zheng \cite{ksz} study actions hidden between mutual fund reports through the return gap. Our outcome is a change in quantities. Observing the total on every date lets us use the entire path between reports. Hempel, Isley, Kahn and McCabe \cite{h} link money funds to private repo transactions to study the allocation of lending alongside the facility. Here all comparisons stay within the facility. The economic question is how much redistribution of exposure across reported names is already forced by a more limited public record.
 
-\section{What the path of totals forces}\label{sec:path}
+\section{Restrictions from the path of aggregate balances}\label{sec:path}
 
 Fix $m$ labels and dates $0,\ldots,T$ with $T\ge1$. Position $x_{it}$ is a nonnegative integer no larger than a fixed integer $u_i$. A zero records absence. Let $x_t$ denote the vector on date $t$, $q_t=\sum_i x_{it}$ and $\pos{z}=\max(z,0)$. For the transition into date $t$, put
 \[
@@ -105,7 +105,7 @@ Write $L(u,v)$ for \eqref{eq:L} on dates $u$ through $v$. Given a calendar $0=t_
 \end{equation}
 The constructions agree at the shared endpoints. Within each interval a positive lower bound can be placed on any one transition, so specifying a date for the offset requires more information whenever the interval has at least two transitions. For a nondecreasing loss in the daily offsets one need only optimize over the profiles in Theorem~\ref{th:front}. In particular, the smallest possible peak on one interval of length $d$ is $\lceil L/d\rceil$.
 
-\subsection*{What group totals add}
+\subsection*{Additional restrictions from group totals}
 
 Take a fixed partition of labels into groups $g$. Write $z_{gt}=\sum_{i\in g}x_{it}$ and let $h_{gt}$ be the offset computed separately inside group $g$. Define the offset across groups
 \[
@@ -117,11 +117,11 @@ Adding and subtracting the group increases in \eqref{eq:offset} gives the identi
 \end{equation}
 If the release includes daily group totals, $\sum_t c_t$ is known. The remaining feasible set factors by groups whenever each other constraint refers to a single group. The sharp lower bound then adds the separate group minima to $\sum_t c_t$. In particular, observing a group contraction on the same day as another group's expansion forces a positive offset even if every group admits zero offset internally.
 
-\section{Names and amounts}\label{sec:lists}
+\section{Identification from participant names and balances}\label{sec:lists}
 
 Theorem~\ref{th:front} allows the active list to change freely. Even a count can matter. With two units at the same label on both endpoints and a constant total, the bound in \eqref{eq:L} is zero. Requiring two active labels on the middle date forces the path $(2,0),(1,1),(2,0)$ and two units of offset. We first give the observer the entire active list. Its minimum bounds the count-only minimum from above when both releases include the same other observations.
 
-\subsection*{Daily names}
+\subsection*{Daily participant identities}
 
 Suppose the unknown position of each label on each date is restricted to a specified integer interval $[\ell_{it},u_{it}]$. A named participation list fixes absent positions at zero and imposes a floor of one on each active position. A snapshot fixes both bounds to the observed amount. We assume feasibility, known totals and fixed initial and terminal positions.
 
@@ -150,7 +150,7 @@ An optimum has no negative residual cycle, since sending flow around one would l
 
 The common node is an accounting device. It charges for the increases left after matching each label's old balance to its new one. The implementation splits the problem at every full report and checks both sides of \eqref{eq:dual} exactly on every interval.
 
-\subsection*{Daily amounts}
+\subsection*{Daily position sizes}
 
 Now the observer receives only the multiset of balances on each date, padded with zeros to a known roster size $m$. All labels share a cap, are always available and can be permuted freely on every date. There are no named snapshots. Write $y_{1t}\le\cdots\le y_{mt}$ for the sorted amounts. Define $A_t(s)=\#\{i:y_{it}>s\}$.
 
@@ -169,7 +169,7 @@ At threshold $s$, each unit of increase counts an upward crossing integrated ove
 
 The sorted matching argument is the one-dimensional transport calculation for absolute distance \cite[Proposition 3.9]{peyre}, written here in terms of upcrossings. It also explains how an observer can learn a great deal from anonymous quantities. In a contraction, expansion in the number of large positions at some thresholds forces increases somewhere, even if the owner of every large position is unknown. For a fixed partition with amounts reported separately in each group, apply Proposition~\ref{prop:anon} within groups and add $\sum_t c_t$.
 
-\section{Which dates should be reported?}\label{sec:dates}
+\section{Selection of disclosure dates}\label{sec:dates}
 
 Consider again the experiment with daily totals and full snapshots, with no participation constraints. The endpoints $0,T$ are free and the designer can request $k$ dates strictly between them. Score each calendar by the fraction $V/H$ that its reports force under \eqref{eq:partition}, for panels with $H>0$. The designer may see the totals and endpoint positions before randomizing. All dates are chosen before observing the interior positions. The panel is fixed before the random draw. This order matters, since a calendar chosen after inspecting the hidden panel may itself carry information.
 
@@ -240,9 +240,9 @@ The matrix $X^*$ has column rank 178. Integer elimination modulo 1009 gives 178 
 
 Uniqueness is conditional on a fixed classification. Time-varying assignments and the split between banks and dealers are outside that calculation. We therefore also give a restrictive comparison that holds every position of every residual label fixed. Any finer allocation of those unchanged rows to banks and dealers can be kept in place. The pooled comparison in the opening section requires no group assignment.
 
-\section{How much the releases reveal}\label{sec:results}
+\section{Information in public releases}\label{sec:results}
 
-\subsection*{The measured offset}
+\subsection*{Estimated offsetting flows}
 
 Across the 747 transitions, increases in individual positions sum to \$34,737.074 billion. Positive aggregate changes sum to \$11,779.335 billion. The difference, \$22,957.739 billion, is 66.09\% of gross increases. Every transition has a positive offset. The minimum is \$3.685 billion, the median \$29.209 billion and the maximum \$89.274 billion.
 
@@ -267,7 +267,7 @@ Changes within the MMF group account for 75.24\% of the full offset. For instanc
 
 The offset in the first, second and third twelve-month periods was \$8,116.572, \$8,420.975 and \$6,420.192 billion, assigning a transition to its ending date. The corresponding across-group amounts fell from \$1,576.372 to \$807.519 to \$241.770 billion. In the final period, group totals alone exposed under 4\% of the offset.
 
-\subsection*{What can be recovered without the full panel?}
+\subsection*{Identification with incomplete panel data}
 
 Table 2 compares sharp minima under different releases. In rows using month-end amounts, the full opening vector on October 1, 2021 is also observed. Month-end means the last operation in each calendar month. Anonymous rows have no named endpoints. A name in the list experiments is a label that is stable over time. In the grouped anonymous experiment, each amount has a group tag and the group roster sizes are fixed.
 
@@ -296,7 +296,7 @@ One concern is that a low-cost path might assign a small participant the entire 
 
 The anonymous release has a different strength. Even on the 18 transitions where take-up moved by at most \$1 billion, the sorted comparisons compel \$441.375 billion of the \$690.144 billion observed. But the release allows a very large upper endpoint. Over all dates, alternating ranks on the 178-label roster gives a sharp maximum of \$1,091,660.556 billion. This exercise leaves identities wholly unconstrained. The strong lower bound coexists with little information about the upper tail of feasible turnover.
 
-\subsection*{Timing with a common number of reports}
+\subsection*{Timing under a fixed disclosure count}
 
 Holding the number of reported amounts fixed yields a cleaner experiment on timing. We keep the opening and terminal positions, all daily totals and 35 additional full reports. The month-end schedule uses 36 intervals of 19 to 23 transitions. A second schedule rounds $747j/36$ to the nearest integer, with ties to even, for $j=0,\ldots,36$. Both schedules force zero in the pooled experiment.
 
@@ -333,11 +333,8 @@ The bounds answer a question about record keeping. They use feasibility under ob
 
 \Needspace{4\baselineskip}
 \section*{Acknowledgment}
-Astra (OpenAI GPT-6.3 Astra) developed the question, constructions and proofs, reconciled the data, wrote and ran the replication checks, and drafted and revised the manuscript.
+Astra, an AI assistant from OpenAI, developed the question, constructions and proofs, reconciled the data, wrote and ran the replication checks, and drafted and revised the manuscript. \begingroup \fontsize{12bp}{17bp}\selectfont \renewcommand{\refname}{References} The model used was GPT-6.3 Astra.
 
-\begingroup
-\fontsize{12bp}{17bp}\selectfont
-\renewcommand{\refname}{References}
 \begin{thebibliography}{99}
 \setlength{\itemsep}{1pt}\setlength{\parsep}{0pt}
 \bibitem{dh} S. J. Davis and J. Haltiwanger (1999). \web{https://doi.org/10.1016/S1573-4463(99)30027-4}{Gross job flows}. Handbook of Labor Economics 3B, 2711--2805.
