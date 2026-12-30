@@ -1,41 +1,68 @@
-Current typesetting, 15 pages
-paper.pdf SHA-256  4ee75e3fac9bc3318b992969bbcadfe9e9f0746b59a5e9dac43072a51512eb4d
-paper.tex SHA-256  9f20975a145ddde1b0ba53142a4cb75ddc2594f93f807b96d889d1201a2466e1
+What daily totals miss in overnight reverse repo · v2.0
+Reproduction record, 31 December 2026
+Windows x64, CPython 3.12.14, numpy 2.3.5, xlrd 2.0.2, highspy 1.12.0
 
-Original verification record, commit 17869dcfc930f8ecfe8a90990bd43536523148c9
+A fresh environment used the three pinned wheels. A second download of all
+12 quarterly workbooks and 12 quarterly API files matched the 24 source
+digests. The clean run had no access to precomputed results in its input
+tree. It started with the nine programs, six certificate archives, source
+manifest and requirements. All 14 outputs matched byte for byte. A second
+run in comparison mode verified all 14 files. All eight output files of
+the previous edition retain their exact bytes.
 
-Reproduction record, December 19, 2026
-What daily totals miss in overnight reverse repo · v1.0
-Windows x64, CPython 3.12.14, numpy 2.3.5, xlrd 2.0.2, highspy 1.12.0.
+The reconciliation covered 748 regular operations and 66,397 settled
+positions. The count-only checks covered 36 pooled and 108 group blocks.
+The consecutive-count checks matched integer price bounds to assignments.
+The minimum first reached the full-list value at 20 operations and the
+maximum at 16 on each of the three specifications. Both individual-window
+experiments passed in both directions.
 
-A new virtual environment installed the three pinned wheels.
-A second collection of the 24 files matched the original SHA-256 digests.
-Reconciled 66,397 settled rows and 748 operations.
-8 results files reproduced byte for byte.
-The comparison included 288 block-level integer optimality checks in the main
-runs, 36 more under the spelling sensitivity, and the finite tests documented
-in the paper. The upper and lower bounds are conditional on the specified
-disclosure experiments. Reproduction does not test behavioral assumptions.
+The schedule verifier checked all 218 alternative panels, including their
+full count tables. The common 2,742 entries and either of the two choices
+give the two minimal tables of 2,744 counts. The schedule for arbitrary
+size lists on the same histories contains 234,212 entries. All 23,710
+closed-schedule tests on three labels and five dates passed.
 
-SHA-256 of all other files in this release
-311cd3ad6ed8311d4eb733dccf91229f9ee5ceeda01711c5b7f3aa3c0b9539a9  CITATION.cff
-cae17ee3161b4eef23b2c9a68303de329c24e4059f8e37b7a03e81c2e2c2c0b2  README.md
-e8a3f1eec36b0387ff67ef888e222b8411991999eb2536f8941aa5e2d49e348a  REPLICATION.md
+The page calculations matched the CSV files at all 747 transitions,
+20 common horizons and 747 possible starting dates.
+The original release remains at v1.0.
+
+SHA-256 of the other 37 files in this release
+
+a80b0e7df575ede72cee756a6c2859839d668b43bee8e9c88bc66735cefc60c2  CITATION.cff
+943ecf8e65e7da71e7f88399436fc45acf9a0e669f5f3dfc761d83b0b81825ec  README.md
+8789fc5d961c8b5ee5f4af04cc5efad02bbcdd27b9f62e140700df7a6ecefde0  REPLICATION.md
+6948b85af6710d035747f9861e9228a9f012e7018dbfc392476b8106cac50a97  certificates/calendar.npz
+25141da44c9613b636fcdf584c6a00d0eb6199e496c08ed1e0ad8eb57407aa88  certificates/counts.npz
+f0043b2812639620a9022b87d7019955baa0eb98d0f48f0c174f2a251d211a9f  certificates/main.npz
+d2ddec62a87ad433aefcd73774a7d67429a65b2e5885920869560f9b9493d820  certificates/merged.npz
+91a0d362fdec2b5cab60d98807cb132c4da4df14136432c2c5c338503235ac69  certificates/omitted.npz
+29b2079292324a5234b79be3496a2d4724abbda380d1dc71c24478cbbd724dc6  certificates/schedule.npz
 8d95a8b79253f6eb062f10a38501f755e3b7ef0c4fb94d615a7bbe5eff40ab37  code/checks.py
+c8928824501927c3266921a8290d2ba26cf4594ce45bbdda2a50caf2f85a332b  code/counts.py
 ee6a832274e8947a87674bf306a28615ec2e334eebed7fce09e79d3f1c9ecd53  code/engine.py
 31ed8481d911d25b10cb5098bb6120d678e2af91f7a30546390c1340addeb67b  code/network.py
-66e9e176f1c68f5e0ec8df6e430b090cf8c973df8071df3063af600ef69d6d36  code/run.py
+45f6f290b2f1842538aaf5cab34485a1307702b632e12f5fd02641ec22291948  code/run.py
+888b9ad028f0c0b2726061fed38d96ebfa97cfe6a63e23e37146c218d4fdd485  code/schedule.py
 33bf07c9586a4d81708fd3ebb2da25167a99f3dc63ab5255d9eda75a8f8307b4  code/source.py
+bf3973fe84dc1c8adc9d0612abd5ffdfb67a7cedc27c736756e704b5bb5c0958  code/test_windows.py
+244895981b757b986dcac7da628d0cf5d24f1e108a82f6281924936147fc2984  code/windows.py
 9e6b54d048f43ec31324321b2ed4f4ede71a5478d76ff52ffbed9470e7fe260d  data/sources.json
-9051f6c9440ee25339555cec8de13b4c6f5a460df57d8197edeb32258e63e6e8  index.html
-49d5b23e2d6e7dce84886f8f684fa2dd7503c7a52dfefe0335173629d07dbbf5  paper.pdf
-342fc818973a917524e2a957e447f202b3a742939f32e13d0db960c90b6ae3cf  paper.tex
+6a5641cb35d196fcf8cd823b3369b244b8eb12421b9c1e3bb7f05c2c7d52b9e2  index.html
+9132b735c4afbe2101410bafd4eb720cd8d949f3c162e41297d2df5d2745e628  paper.pdf
+cf60c0486766f7e67fb5d96c34ba61125efca3d9a9bd5d90155a030e5631b732  paper.tex
 b752c74fc94abbe33915e783b6ed240ea903ee00ad21a16db004a0bb7afb9217  requirements.txt
 8f12f62481a21ec80f1cc065151e49c9f59d522424a649a60808c2b1aff94b89  results/calendars.csv
 4079390f9ea9778ae82e52a214c6aa275e867bd9b17867cb2ea10ea2ae9b9791  results/changes.csv
+7860893098a2cbfee86237015774abe84840d2d243882f5a1a677f1c0636eac1  results/counts.csv
+e56f60ce1e21b619ba9c1b2105b8872358b19a6e2c56c0f7f869dcef166ae9b8  results/critical.csv
 e3377482c9a9940ad052e5f91bf3fb9e6ccc69e3555882415b6c02c9e3bcb192  results/cyclic.csv
 314a86d4618314194f3157e4e32c09d637a85dc3efeb94c3d5dc983843ca421a  results/designs.csv
+d161c4ec8d5492b90e14c3f28a55df24cfbb8b8bb8e53f9d37983e3a6a2d4a63  results/deviations.csv
 3d737f02f25387b8071b2208ef0033194bdecfed39ef0253874a88a074f30263  results/flows.csv
 037bdb7ab3e0e18899d4f06e9d4ff0698b05065dd3da1effa439745f5f9100ef  results/intervals.csv
 64147f967cfdff0beb5ecdec4aa3851e364744b11941caafd391de5e1ae0ad9f  results/network.csv
+f3a03c338f0dd990e5454d67e1582269816c0bd48ff5cfc6cc6071347d730f01  results/schedules.csv
 3c57ea963229a304ecbc7730ce46d0594cc54843dfad56d4eb4748ce39c9c4ae  results/summary.json
+0b89da59bffaf943e2e99d03f9daed37c75cdded29ec8a36de08d606ace3747a  results/window_checks.csv
+f9ec0f272b873afb8ecab0d21f871e71c47f702f4c49e9ccb2f6be3017f9dc30  results/windows.csv

@@ -6,6 +6,10 @@ from source import BASE, U, SPECIAL, day_rows, identify, get_files, check
 from engine import flows, hidden, bridge, value, weights, cyclic, oracle
 from network import reconstruct
 from checks import audit
+from windows import save_tables, one_count
+from counts import check_counts
+from test_windows import audit_windows
+from schedule import verify as verify_schedules
 
 def write(out,name,cols,rows):
     with (out/name).open('w',encoding='utf8',newline='') as h:
@@ -113,7 +117,12 @@ def run(raw,out):
              collapsed=mergedres,smallest_change=[dates[pair],dates[pair+1],int(h[pair])],
              peak=int(x.max()),min_participants=int(n.min()),max_participants=int(n.max()),tests=tests)
     (out/'summary.json').write_text(json.dumps(rpt,indent=2,sort_keys=True)+'\n',encoding='utf8',newline='\n')
-    print(json.dumps(rpt),flush=True)
+    print('Small-window tests:',audit_windows(),flush=True)
+    check_counts(out,dates,arrays,ts,units)
+    save_tables(out,x,merged,np.delete(x,s,axis=0))
+    one_count(x,dates,out)
+    verify_schedules(out,x,dates)
+    print('Original panel and calendar checks reproduced.',flush=True)
 
 def dig(folder):
     return {f.name:hashlib.sha256(f.read_bytes()).hexdigest() for f in folder.iterdir() if f.is_file()}
